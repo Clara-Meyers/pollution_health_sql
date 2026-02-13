@@ -23,5 +23,3 @@ This project analyzes air pollution (PM2.5) and respiratory mortality using OWID
 - Temporal evolution of PM2.5 and mortality.  
 - Correlation between PM2.5 exposure and mortality rate.  
 - Countries with the largest decrease in mortality and pollution exposure.  
-
-## Project Structure
